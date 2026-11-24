@@ -1,0 +1,36 @@
+# Shared matplotlib style for all figures of the AWI-ESM3 CMIP7 papers (veg-HR, cc-LR).
+# Basis: GMD submission guidelines (one sans-serif family, embedded; vector preferred) and the
+# research in notes/figure_design_research.md. Use through figstyle.py, which also sets sizes and colours.
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, DejaVu Sans
+font.size: 7
+axes.titlesize: 7
+axes.labelsize: 7
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 6.5
+mathtext.default: regular        # W m$^{-2}$ in the text font
+axes.linewidth: 0.6
+lines.linewidth: 1.0
+lines.markersize: 3
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.major.size: 3
+ytick.major.size: 3
+xtick.direction: out
+ytick.direction: out
+axes.spines.top: False
+axes.spines.right: False
+legend.frameon: True             # thin grey frame (Jan, 2026-10-23); place keys only in empty space
+legend.fancybox: False
+legend.edgecolor: 0.6
+legend.facecolor: white
+legend.framealpha: 1.0
+legend.linewidth: 0.5
+legend.borderpad: 0.4
+figure.constrained_layout.use: True
+savefig.dpi: 600                 # PNG resolution (the papers include PNGs)
+pdf.fonttype: 42                 # embed TrueType fonts
+ps.fonttype: 42
+svg.fonttype: none
+image.cmap: PuOr_r

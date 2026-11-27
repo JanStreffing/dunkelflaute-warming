@@ -3,7 +3,7 @@
 Code for the paper
 
 > Streffing, J., Wang, J., Chen, Y., Jung, T., and Lohmann, G.: Warming brings more winter wind-and-solar droughts as
-> blocked flow weakens. Submitted to Nature Climate Change (2026).
+> pressure gradients slacken. Submitted to Nature Climate Change (2026).
 
 This repository holds tagged snapshots of the analysis code at the submission and at each review round. Development
 happens elsewhere; the snapshots are what the paper's numbers and figures were produced with.

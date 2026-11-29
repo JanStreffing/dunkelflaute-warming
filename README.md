@@ -21,6 +21,13 @@ happens elsewhere; the snapshots are what the paper's numbers and figures were p
   - `regimes/`: regimes, geostrophic speed, transfer, land use, hub height, and their robustness checks.
   - `era5/`, `dart/`, `tco95/`, `tco319/`: ERA5 validation and the AWI-CM3 9, 100 and 31 km runs.
   - `analysis/`, `plotting/`: shared helpers and diagnostic plots.
+- `analysis/wind/`: the 100 m wind reconstruction and its calibration against ERA5 (`scripts/methods/loglaw/`,
+  `scripts/methods/calibration/calibrate_quantile_mapping.py`), the ERA5 downloads, roughness checks, and the
+  comparison of reconstruction methods, with their job scripts.
+- `analysis/solar/`: the surface solar radiation reconstruction from cloud cover (models v1 to v7; the paper uses v5
+  for the 9 km runs and v7 for the 31 km runs, while the 100 km runs provide their own solar
+  radiation; v6 is the predecessor of v7 with two cloud layers instead of four), its training, evaluation, and ERA5 downloads, with their
+  job scripts. The trained models are archived with the derived data at Zenodo.
 - `analysis/jobs/`: the Slurm job scripts used on the DKRZ supercomputer Levante.
 - `analysis/cmip6_used_files/`: the list of every CMIP6 file the extraction scripts read, by part of the analysis
   (paths relative to the CMIP6 data pool at DKRZ, `/pool/data/CMIP6/data/`).

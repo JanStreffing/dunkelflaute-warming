@@ -1,0 +1,22 @@
+{
+  "title": "Code for: Warming brings more winter wind-and-solar droughts as pressure gradients slacken",
+  "upload_type": "software",
+  "description": "<p>Analysis and plotting code for the paper <em>Warming brings more winter wind-and-solar droughts as pressure gradients slacken</em> (Streffing, Wang, Chen, Jung and Lohmann, submitted to Nature Climate Change, 2026): wind and solar reconstruction, event detection, per-kelvin changes, weather-regime and pressure-gradient analysis, land-use and hub-height tests, and the scripts behind every figure. The derived data are archived at <a href=\"https://doi.org/10.5281/zenodo.24695706\">doi:10.5281/zenodo.24695706</a>.</p>",
+  "creators": [
+    {"name": "Streffing, Jan", "affiliation": "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research", "orcid": "0000-0001-9515-3322"},
+    {"name": "Wang, Jing", "affiliation": "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research", "orcid": "0009-0003-6689-5978"},
+    {"name": "Chen, Yugeng", "affiliation": "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research", "orcid": "0009-0007-2310-8099"},
+    {"name": "Jung, Thomas", "affiliation": "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research; University of Bremen", "orcid": "0000-0002-2651-1293"},
+    {"name": "Lohmann, Gerrit", "affiliation": "Alfred Wegener Institute, Helmholtz Centre for Polar and Marine Research; University of Bremen", "orcid": "0000-0003-2089-733X"}
+  ],
+  "license": "MIT",
+  "keywords": ["Dunkelflaute", "wind drought", "renewable energy", "climate change", "CMIP6", "AWI-CM3", "weather regimes", "high-resolution climate modelling"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24695706", "relation": "compiles", "resource_type": "dataset", "scheme": "doi"}
+  ],
+  "grants": [
+    {"id": "10.13039/501100000780::101081383"},
+    {"id": "10.13039/501100000780::101184962"},
+    {"id": "10.13039/501100000780::101118519"}
+  ]
+}
